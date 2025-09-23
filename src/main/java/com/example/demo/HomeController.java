@@ -8,7 +8,7 @@ public class HomeController {
 
     @GetMapping("/")
     public String home() {
-        return "Hello from Spring Boot deployed on Tomcat!";
+        return "Hello from Tharun Kumar Karnati deployed a Spring Boot Application on Tomcat!";
     }
 }
 
